@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8">
+        <title>Реєстрація</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="form">
+            <h1>Реєстрація</h1>
+            <form>
+                <input type="text" placeholder="ім'я" required><br>
+                <input type="email" placeholder="електронна пошта" required><br>
+                <input type="password" placeholder="пароль" required><br>
+                <input type="password" placeholder=" підтвердіть пароль" required><br>
+                <select required>
+                    <option value="">країна</option>
+                    <option value="ua">Україна</option>
+                    <option value="de">Німеччина</option>
+                    <option value="us">Америка</option>
+                </select>
+                <div class="gender">
+                    <h2>стать:</h2>
+                    <label><input type="radio" name="gander" value="male">жіноча</label>
+                    <label><input type="radio" name="gander" value="male">чоловіча</label>
+                </div>
+                <div class="terns">
+                    <label><input type="checkbox" required>погоджуєтеся з умовами</label>
+                </div>
+                <button type="submit">Зареєструватися</button>
+            </form>
+        </div>
+    </body>
+</html>
